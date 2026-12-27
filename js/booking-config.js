@@ -11,7 +11,8 @@
  */
 
 const OPEN_HOUR = 19;
-const OPEN_MINUTE = 24;
+const OPEN_MINUTE = 45;
+const OPEN_SECOND = 15;
 
 const TIME_ZONE = "Asia/Kolkata";
 
@@ -84,7 +85,8 @@ function getTodayOpeningTimeNumber() {
         p.month * 100000000 +
         p.day * 1000000 +
         OPEN_HOUR * 10000 +
-        OPEN_MINUTE * 100
+        OPEN_MINUTE * 100 +
+        OPEN_SECOND
     );
 }
 
@@ -120,7 +122,7 @@ function getOpeningDateForToday() {
             p.day,
             OPEN_HOUR,
             OPEN_MINUTE,
-            0
+            OPEN_SECOND
         )
     );
 }
@@ -174,7 +176,7 @@ function getOpeningTimeText() {
             1,
             OPEN_HOUR,
             OPEN_MINUTE,
-            0
+            OPEN_SECOND
         )
     );
 
