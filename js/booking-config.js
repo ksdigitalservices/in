@@ -99,7 +99,13 @@ function getTodayOpeningTimeNumber() {
  * BEFORE the opening time = CLOSED
  */
 function isBookingOpen() {
-    return getIndiaTimeNumber() >= getTodayOpeningTimeNumber();
+    // Compare India wall-clock timestamps using Date objects.
+    // Avoid large YYYYMMDDHHMMSS numbers, which exceed
+    // JavaScript's safe integer precision and can miscompare seconds.
+    const now = getIndiaNowAsUTC();
+    const todayOpening = getOpeningDateForToday();
+
+    return now.getTime() >= todayOpening.getTime();
 }
 
 
