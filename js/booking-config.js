@@ -3,11 +3,11 @@
  * BOOKING CONFIGURATION
  * ============================================================
  *
- * Change ONLY these two values to change the daily opening time.
+ * Change these three values to change the daily opening time.
  *
  * Example:
- * 21:40 = 9:40 PM IST
- * 10:30 = 10:30 AM IST
+ * 19:45:15 = 7:45:15 PM IST
+ * 10:30:00 = 10:30:00 AM IST
  */
 
 const OPEN_HOUR = 19;
@@ -184,6 +184,7 @@ function getOpeningTimeText() {
         timeZone: TIME_ZONE,
         hour: "numeric",
         minute: "2-digit",
+        second: "2-digit",
         hour12: true
     }).format(date);
 }
