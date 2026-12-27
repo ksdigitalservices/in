@@ -10,8 +10,8 @@
  * 10:30 = 10:30 AM IST
  */
 
-const OPEN_HOUR = 11;
-const OPEN_MINUTE = 00;
+const OPEN_HOUR = 19;
+const OPEN_MINUTE = 24;
 
 const TIME_ZONE = "Asia/Kolkata";
 
