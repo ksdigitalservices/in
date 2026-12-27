@@ -8,7 +8,7 @@
  * Example:
  * 19:45:15 = 7:45:15 PM IST
  * 10:30:00 = 10:30:00 AM IST
- */ 
+ */  
 
 const OPEN_HOUR = 8;
 const OPEN_MINUTE = 0;
