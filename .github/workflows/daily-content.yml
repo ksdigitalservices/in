@@ -2,9 +2,15 @@ name: Daily content candidate
 
 on:
   schedule:
-    # Edit this cron and IANA timezone to change the daily writing schedule.
-    - cron: '15 7 * * *'
-      timezone: 'Asia/Kolkata'
+    # 01:45 UTC = 07:15 Asia/Kolkata. Change cron and TZ together if needed.
+    - cron: '45 1 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-content.yml'
+      - '.github/content-manager/publish.py'
+      - '.github/content-manager/test_publish.py'
+      - '.github/content-manager/article.html'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -27,7 +33,6 @@ jobs:
     timeout-minutes: 15
     env:
       TZ: Asia/Kolkata
-      REPORT: ${{ runner.temp }}/ks-daily-report.json
     steps:
       - name: Checkout latest main
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -37,6 +42,7 @@ jobs:
       - name: Confirm repository state
         run: |
           set -euo pipefail
+          echo "REPORT=$RUNNER_TEMP/ks-daily-report.json" >> "$GITHUB_ENV"
           test "$(git branch --show-current)" = main
           git fetch origin main
           git merge --ff-only origin/main
@@ -91,7 +97,7 @@ jobs:
             echo "Diff reviewed: allowed four files only; no whitespace errors." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Create a review branch and pull request
-        if: steps.scope.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.dry_run == false)
+        if: steps.scope.outputs.changed == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false))
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -127,8 +133,8 @@ jobs:
           fi
           echo "Deployment pending. This workflow intentionally does not push main or change Pages settings." >> "$GITHUB_STEP_SUMMARY"
       - name: Dry run summary
-        if: steps.scope.outputs.changed == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run
-        run: echo "Dry run only; nothing committed or deployed." >> "$GITHUB_STEP_SUMMARY"
+        if: steps.scope.outputs.changed == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run))
+        run: echo "Validation run only; nothing committed or deployed." >> "$GITHUB_STEP_SUMMARY"
       - name: Final run status
         if: always()
         env:
