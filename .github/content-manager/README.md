@@ -8,8 +8,8 @@
 
 ## Configuration / safe operation
 
-- Change the cron + IANA timezone and TZ value in `.github/workflows/daily-content.yml` via reviewed PR. Match the reviewer schedule so it follows the workflow.
-- GitHub Actions > Daily content candidate > Run workflow > dry_run=true previews and validates without committing.
+- Change the UTC cron (01:45 UTC = 07:15 IST) and IANA TZ value in `.github/workflows/daily-content.yml` via reviewed PR. Match the reviewer schedule so it follows the workflow.
+- GitHub Actions > Daily content candidate > Run workflow > dry_run=true previews and validates without committing. Main-branch pushes that change the generator, template, tests or workflow also run validation only, never publish.
 - If a candidate already exists, the workflow will not duplicate its commit or force-push. If a ready entry isn't available, it reports a no-op.
 - Daily runner failures show the GitHub job status and step output. If Actions cannot write branches or create PRs, retain the failure and resolve permissions through GitHub settings; do not bypass branch protection.
 - GitHub Actions schedules are best effort and can be delayed (GitHub may disable inactive public-repository schedules).
