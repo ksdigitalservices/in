@@ -1,0 +1,450 @@
+{
+  "files": 195,
+  "html": 145,
+  "sitemapEntries": 144,
+  "sitemapMissing": [
+    "/printout-near-as-rao-nagar",
+    "/printout-near-cherlapally",
+    "/printout-near-ecil-bus-stop",
+    "/printout-near-ecil",
+    "/printout-near-hb-colony",
+    "/printout-near-kapra",
+    "/printout-near-kushaiguda",
+    "/printout-near-nfc",
+    "/printout-near-tcs-ion-moula-ali",
+    "/printout-near-tcs-ion",
+    "/printout",
+    "/xerox-near-ecil",
+    "/xerox-near-kapra",
+    "/xerox-near-kushaiguda",
+    "/xerox-near-me",
+    "/xerox-near-moula-ali",
+    "/xerox-near-nfc"
+  ],
+  "linksChecked": 2497,
+  "brokenDistinct": 41,
+  "broken": [
+    {
+      "target": "/printout-near-tcs-ion-moula-ali",
+      "refCount": 26,
+      "examples": [
+        "aadhaar-address-update.html",
+        "aadhaar-pvc-card-ecil.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-moula-ali",
+      "refCount": 17,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-kapra",
+      "refCount": 16,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-kushaiguda",
+      "refCount": 16,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-cherlapally",
+      "refCount": 16,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-kushaiguda",
+      "refCount": 16,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-me",
+      "refCount": 16,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-ecil",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-as-rao-nagar",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-nfc",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-hb-colony",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-ecil-bus-stop",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/printout-near-tcs-ion",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-ecil",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-nfc",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/xerox-near-kapra",
+      "refCount": 15,
+      "examples": [
+        "aadhaar-pvc-card-ecil.html",
+        "aadhaar-pvc-card-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/pf-moula-ali",
+      "refCount": 3,
+      "examples": [
+        "internet-cener-tirumala-nagar.html",
+        "internet-center-hb-colony.html"
+      ]
+    },
+    {
+      "target": "/aadhaar-download.png",
+      "refCount": 1,
+      "examples": [
+        "aadhaar-card-download-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/aadhaar-pvc-card.png",
+      "refCount": 1,
+      "examples": [
+        "aadhaar-pvc-card-printing-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/bank-kyc-update.png",
+      "refCount": 1,
+      "examples": [
+        "bank-kyc-update-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/bus-ticket-booking.png",
+      "refCount": 1,
+      "examples": [
+        "bus-ticket-booking-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/pvc-card-printing.png",
+      "refCount": 1,
+      "examples": [
+        "card-printing-services-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/company-registration.png",
+      "refCount": 1,
+      "examples": [
+        "company-registration-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/cyber-cafe.png",
+      "refCount": 1,
+      "examples": [
+        "cyber-cafe-near-me-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/driving-license-download.png",
+      "refCount": 1,
+      "examples": [
+        "driving-license-download-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/flight-ticket-booking.png",
+      "refCount": 1,
+      "examples": [
+        "flight-ticket-booking-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/id-card-printing.png",
+      "refCount": 1,
+      "examples": [
+        "id-card-printing-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/iec-registration.png",
+      "refCount": 1,
+      "examples": [
+        "iec-registration-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/internet-center-ecil",
+      "refCount": 1,
+      "examples": [
+        "index.html"
+      ]
+    },
+    {
+      "target": "/internet-center-kapra",
+      "refCount": 1,
+      "examples": [
+        "index.html"
+      ]
+    },
+    {
+      "target": "/internet-center-kushaiguda",
+      "refCount": 1,
+      "examples": [
+        "index.html"
+      ]
+    },
+    {
+      "target": "/irctc-train-ticket-booking.png",
+      "refCount": 1,
+      "examples": [
+        "irctc-train-ticket-booking-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/net-banking-registration.png",
+      "refCount": 1,
+      "examples": [
+        "net-banking-registration-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/panaadhaar.png",
+      "refCount": 1,
+      "examples": [
+        "pan-aadhaar-link-status-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/pan-aadhaar-linking.png",
+      "refCount": 1,
+      "examples": [
+        "pan-aadhaar-linking-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/pan-card-download.png",
+      "refCount": 1,
+      "examples": [
+        "pan-card-download-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/partnership-registration.png",
+      "refCount": 1,
+      "examples": [
+        "partnership-registration-moula-ali.html"
+      ]
+    },
+    {
+      "target": "https://ksdigitalservices.in/passport-services",
+      "refCount": 1,
+      "examples": [
+        "passport.html"
+      ]
+    },
+    {
+      "target": "/photo-resize.png",
+      "refCount": 1,
+      "examples": [
+        "photo-resize-service-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/trademark-registration.png",
+      "refCount": 1,
+      "examples": [
+        "trademark-registration-moula-ali.html"
+      ]
+    },
+    {
+      "target": "/vehicle-rc-download.png",
+      "refCount": 1,
+      "examples": [
+        "vehicle-rc-download-moula-ali.html"
+      ]
+    }
+  ],
+  "missingMeta": {
+    "title": {
+      "count": 2,
+      "examples": [
+        "shared-updates.html",
+        "webhook/whatsapp.html"
+      ]
+    },
+    "description": {
+      "count": 17,
+      "examples": [
+        "CGHS.html",
+        "CGHS1.html",
+        "FemaleMarriage.html",
+        "booking/index.html",
+        "curtain/index.html",
+        "dumm1.html",
+        "dummy.html",
+        "dummy1.html"
+      ]
+    },
+    "canonical": {
+      "count": 41,
+      "examples": [
+        "CGHS.html",
+        "CGHS1.html",
+        "FemaleMarriage.html",
+        "aadhaarAddressUpdate.html",
+        "ads.html",
+        "all-services.html",
+        "birth.html",
+        "booking/index.html"
+      ]
+    },
+    "h1": {
+      "count": 11,
+      "examples": [
+        "CGHS.html",
+        "CGHS1.html",
+        "FemaleMarriage.html",
+        "dumm1.html",
+        "dummy.html",
+        "dummy1.html",
+        "shared-updates.html",
+        "shortcut.html"
+      ]
+    },
+    "viewport": {
+      "count": 2,
+      "examples": [
+        "shared-updates.html",
+        "webhook/whatsapp.html"
+      ]
+    }
+  },
+  "duplicateTitles": [
+    {
+      "title": "TTD Ticket Booking in Moula Ali Hyderabad | Tirupati Darshan Booking ECIL",
+      "count": 8,
+      "examples": [
+        "300-darshan-booking-moula-ali.html",
+        "ttd-hyderabad.html",
+        "ttd-online-booking.html"
+      ]
+    },
+    {
+      "title": "Booking",
+      "count": 2,
+      "examples": [
+        "booking/index.html",
+        "slot-booking/index.html"
+      ]
+    },
+    {
+      "title": "Sample Sevak Registration",
+      "count": 2,
+      "examples": [
+        "dumm1.html",
+        "dummy1.html"
+      ]
+    },
+    {
+      "title": "Passport Photo Printing in Moula Ali Hyderabad | Instant Passport Size Photos",
+      "count": 2,
+      "examples": [
+        "passport-photo-printing-moula-ali.html",
+        "passport-size-photo-moula-ali.html"
+      ]
+    },
+    {
+      "title": "Printout, Xerox & Hall Ticket Printout Near Me | Moula Ali ECIL Hyderabad",
+      "count": 4,
+      "examples": [
+        "photo-printing-ecil.html",
+        "photo-printing-moula-ali.html",
+        "printout-near-me.html"
+      ]
+    },
+    {
+      "title": "KS Digital Service - Automated Clipboard",
+      "count": 2,
+      "examples": [
+        "shortcut.html",
+        "shortcut1.html"
+      ]
+    },
+    {
+      "title": "JSON Form Generator",
+      "count": 4,
+      "examples": [
+        "ttdjson.html",
+        "ttdjson1.html",
+        "ttdjson3.html"
+      ]
+    }
+  ],
+  "noAltCount": 3,
+  "robots": "User-agent: *\nDisallow: /private/\nAllow: /\n\nSitemap: https://ksdigitalservices.in/sitemap.xml\n"
+}
